@@ -103,10 +103,10 @@ h2{text-wrap:balance;font:900 var(--d-1)/.95 var(--arch);letter-spacing:-.012em;
 .pre{position:absolute;inset:0;z-index:5;display:none;place-items:center;font:500 clamp(4rem,16vw,12rem)/1 var(--mono);letter-spacing:-.06em;color:var(--led);background:var(--bg);transition:opacity .5s}
 .js .pre.run{display:grid}.pre.done{opacity:0;pointer-events:none}
 .hint{position:absolute;top:76px;left:var(--gut);font:500 var(--t-xs)/1.5 var(--mono);color:var(--mu)}
-.h-c{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:22px var(--gut);align-items:end;padding-bottom:clamp(24px,4vw,40px)}
+.h-c{display:grid;grid-template-columns:minmax(0,1fr);gap:22px var(--gut);align-items:end;padding-bottom:clamp(24px,4vw,40px)}
 h1{font:500 clamp(3.4rem,9.4vw,9rem)/1 var(--mono);letter-spacing:-.065em;margin-top:14px;color:var(--led-tx);text-shadow:0 0 24px var(--bg),0 0 8px var(--bg)}
 .wm{margin-top:18px;line-height:0;filter:drop-shadow(0 0 22px var(--bg)) drop-shadow(0 0 6px var(--bg))}
-.wm-i{display:block;width:clamp(240px,46vw,640px);aspect-ratio:986/463;background:var(--led-tx);-webkit-mask:url(wordmark.png) center/contain no-repeat;mask:url(wordmark.png) center/contain no-repeat}
+.wm-i{display:block;margin:0 auto;width:clamp(240px,46vw,640px);aspect-ratio:986/463;background:var(--led-tx);-webkit-mask:url(wordmark.png) center/contain no-repeat;mask:url(wordmark.png) center/contain no-repeat}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 h1 em{font-style:normal;color:var(--led-tx)}
 .h-s{display:grid;gap:10px}
@@ -136,7 +136,6 @@ h1 em{font-style:normal;color:var(--led-tx)}
 </section>
 
 <section class="sec fotos" id="fotos">
-  <div class="wrap"><div class="head"><span></span><h2 data-t="gal_title">En la cabina y en la pista</h2></div></div>
   <div class="gal">
     <figure class="g1"><img src="prensa-cabina-logo-led.webp" alt="Ñenguele en vivo: dúo en cabina frente al logo en pantalla LED" width="733" height="1100" loading="lazy"><figcaption data-t="cap1">Numbervlad B2B Tapitap</figcaption></figure>
     <figure class="g2"><img src="prensa-live-set-visuales.webp" alt="DJ en cabina con visuales en pantalla y público" width="1100" height="733" loading="lazy"><figcaption data-t="cap2">EXOS · Inauguración Mundial 2026</figcaption></figure>
@@ -308,6 +307,7 @@ html:not(.js) .stage{display:none}html:not(.js) .bio{margin-bottom:26px}
 <!-- PRENSA + RIDER -->
 <style>
 #fotos .gal{margin-bottom:0}
+#fotos{padding-top:6px;border-top:0}
 .gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(170px,22vw,360px);gap:6px;padding:0 6px;margin-bottom:clamp(60px,9vw,120px)}
 .gal figure{margin:0;position:relative;overflow:hidden;background:var(--bg2)}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
